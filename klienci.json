@@ -1,0 +1,12 @@
+[
+  {"id_klient": 1, "nazwisko": "Jan Kowalski", "miasto": "Warszawa", "segment": "VIP"},
+  {"id_klient": 2, "nazwisko": "Anna Nowak", "miasto": "Kraków", "segment": "Standard"},
+  {"id_klient": 3, "nazwisko": "Marek Ryś", "miasto": "Warszawa", "segment": "Standard"},
+  {"id_klient": 4, "nazwisko": "Ewa Mazur", "miasto": "Gdańsk", "segment": "Silver"},
+  {"id_klient": 5, "nazwisko": "Piotr Zieliński", "miasto": "Wrocław", "segment": "VIP"},
+  {"id_klient": 6, "nazwisko": "Zofia Król", "miasto": "Poznań", "segment": "Standard"},
+  {"id_klient": 7, "nazwisko": "Tomasz Bąk", "miasto": "Łódź", "segment": "Silver"},
+  {"id_klient": 8, "nazwisko": "Monika Wilk", "miasto": "Lublin", "segment": "Standard"},
+  {"id_klient": 9, "nazwisko": "Adam Smoczyk", "miasto": "Warszawa", "segment": "VIP"},
+  {"id_klient": 10, "nazwisko": "Marta Jurek", "miasto": "Kraków", "segment": "Standard"}
+]

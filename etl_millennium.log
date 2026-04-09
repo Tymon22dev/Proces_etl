@@ -1,0 +1,23 @@
+2026-04-08 01:12:50,966 [INFO] Rozpoczęcie procesu ETL. Cel: schemat_gwiazdy.db
+2026-04-08 01:12:50,967 [INFO] Wczytywanie danych źródłowych...
+2026-04-08 01:12:50,969 [ERROR] WYSTĄPIŁ BŁĄD: No columns to parse from file
+2026-04-08 01:12:52,062 [INFO] Rozpoczęcie procesu ETL. Cel: schemat_gwiazdy.db
+2026-04-08 01:12:52,063 [INFO] Wczytywanie danych źródłowych...
+2026-04-08 01:12:52,064 [ERROR] WYSTĄPIŁ BŁĄD: No columns to parse from file
+2026-04-08 01:13:58,030 [INFO] Rozpoczęcie procesu ETL. Cel: schemat_gwiazdy.db
+2026-04-08 01:13:58,031 [INFO] Wczytywanie danych źródłowych...
+2026-04-08 01:13:58,047 [INFO] Transformacja danych i pobieranie kursów walut...
+2026-04-08 01:13:58,578 [INFO] Pobrano kurs USD: 3.6888
+2026-04-08 01:13:59,047 [INFO] Pobrano kurs EUR: 4.2694
+2026-04-08 01:13:59,489 [INFO] Pobrano kurs GBP: 4.9
+2026-04-08 01:13:59,924 [INFO] Pobrano kurs CHF: 4.6223
+2026-04-08 01:14:00,010 [INFO] Dodano 10 nowych klientów.
+2026-04-08 01:14:00,059 [INFO] PROCES ETL ZAKOŃCZONY SUKCESEM!
+2026-04-08 01:14:30,341 [INFO] Rozpoczęcie procesu ETL. Cel: schemat_gwiazdy.db
+2026-04-08 01:14:30,342 [INFO] Wczytywanie danych źródłowych...
+2026-04-08 01:14:30,350 [INFO] Transformacja danych i pobieranie kursów walut...
+2026-04-08 01:14:30,874 [INFO] Pobrano kurs USD: 3.6888
+2026-04-08 01:14:31,348 [INFO] Pobrano kurs EUR: 4.2694
+2026-04-08 01:14:31,802 [INFO] Pobrano kurs GBP: 4.9
+2026-04-08 01:14:32,264 [INFO] Pobrano kurs CHF: 4.6223
+2026-04-08 01:14:32,370 [INFO] PROCES ETL ZAKOŃCZONY SUKCESEM!
